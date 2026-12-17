@@ -1,0 +1,26 @@
+{
+	// 让代码片段排在补全候选列表最上面
+	"editor.snippetSuggestions": "top",
+
+	// 输入前缀后直接按 Tab 展开片段（只对 snippet 生效，不影响普通补全）
+	"editor.tabCompletion": "onlySnippets",
+
+	// ================= IntelliSense =================
+	// 和构建任务使用同一个编译器，保证头文件/宏与编译时一致
+	"C_Cpp.default.compilerPath": "E:/SOFTWARE/C/msys64/ucrt64/bin/gcc.exe",
+	"C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+
+	// ================= 代码格式化 =================
+	// 保存时自动格式化；不想自动格式化就把 true 改成 false
+	"editor.formatOnSave": true,
+
+	// C 文件默认用 C/C++ 扩展（内置 clang-format）来格式化
+	"[c]": {
+		"editor.defaultFormatter": "ms-vscode.cpptools"
+	},
+
+	// 使用项目根目录 .clang-format 里的规则
+	"C_Cpp.formatting": "clangFormat",
+	"C_Cpp.clang_format_style": "file",
+	"C_Cpp.clang_format_fallbackStyle": "LLVM"
+}

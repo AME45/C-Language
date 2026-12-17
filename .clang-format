@@ -1,0 +1,43 @@
+# ============================================================
+# clang-format 代码格式化规则（对本目录及所有子目录生效）
+# 用法：VSCode 中 Shift+Alt+F，或保存时自动格式化
+# 想整体换风格：只改下面 BasedOnStyle 这一行即可，可选：
+#   LLVM / Google / Chromium / Mozilla / WebKit / Microsoft / GNU / Linux
+# ============================================================
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+# ---------- 缩进 ----------
+IndentWidth: 4            # 缩进 4 个空格（与现有代码一致）
+TabWidth: 4
+UseTab: Never             # 永远不用 Tab，用空格
+ContinuationIndentWidth: 4
+
+# ---------- 大括号 ----------
+BreakBeforeBraces: Attach  # K&R 风格：左大括号跟在行尾
+                           # 想改成独占一行（Allman）就换成: BreakBeforeBraces: Allman
+
+# ---------- 指针/引用符号 ----------
+PointerAlignment: Right    # 写成 int *p，而不是 int* p
+DerivePointerAlignment: false
+
+# ---------- 短语句 ----------
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+
+# ---------- 行宽 ----------
+ColumnLimit: 120
+
+# ---------- 空格细节 ----------
+SpaceBeforeParens: ControlStatements   # if/for/while 后加空格，函数名后不加
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceAfterCStyleCast: false
+
+# ---------- include ----------
+SortIncludes: Never       # 不自动重排 #include 顺序
+IncludeBlocks: Preserve
